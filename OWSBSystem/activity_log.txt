@@ -1,0 +1,45 @@
+2025-05-08,Added new user: anwar
+2025-05-08,Added new user: hadeel
+2025-05-12,Added new user: nano
+2025-05-12,Added new user: anwar
+2025-05-12,Edited user: anwarr
+2025-05-12,Added new user: nano
+2025-05-12,Deleted user: nano
+2025-05-12,Added new user: x
+2025-05-12,Added new user: x
+2025-05-12,Added new user: mm
+2025-05-12,Edited user: x
+2025-05-12,Deleted user: mm
+2025-05-13,Added new user: anwar
+2025-05-13,Deleted user: anwar
+2025-05-13,Deleted user: 123
+2025-05-13,Deleted user: nano
+2025-05-13,Deleted user: anwar
+2025-05-13,Added new item: food
+2025-05-14,Edited item: food
+2025-05-14,Edited item: frozen
+2025-05-14,Edited item: frozen
+2025-05-14,Added item: food
+2025-05-14,Deleted item: I001
+2025-05-14,Updated item: food
+2025-05-14,Updated item: food
+2025-05-14,Added supplier: nano
+2025-05-14,Added supplier: anwar
+2025-05-15,Added supplier: anwar
+2025-05-20,Added new Purchase Requisition: PR004
+2025-05-21,Added new Purchase Requisition: PR004
+2025-05-21,Added new Purchase Requisition: PR001
+2025-05-21,Added item: nano
+2025-05-23,Added supplier: nano
+2025-05-23,Added supplier: nano
+2025-05-23,Updated supplier: nano5
+2025-05-23,Updated supplier: anwar
+2025-05-23,Added supplier: nano5
+2025-05-23,Deleted supplier: S001
+2025-05-23,Deleted supplier: S002
+2025-05-23,Added supplier: anwar
+2025-05-26,Added supplier: Georgetown
+2025-05-26,Updated supplier: jack
+2025-05-26,Added supplier: OS
+2025-05-26,Added supplier: Jalan
+2025-05-27,Edited user: kelvintran

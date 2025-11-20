@@ -1,0 +1,9 @@
+
+Suppliers
+| SupplierID | Name           | Company             | Contact No  | Email                    | Address                    |
+|------------|----------------|----------------------|--------------|--------------------------|----------------------------|
+| SUP001     | Nour Trading   | Nour Food Supplies   | 0123456789   | nour@foodsupplies.com    | Lot 12, Jalan Selera, KL   |
+| SUP002     | FreshHarvest   | Fresh Harvest Sdn Bhd| 0198765432   | contact@freshharvest.my  | No. 3, Agro Park, Selangor |
+| SUP003     | AlBarakah Co.  | Barakah Foods         | 0132223344   | sales@barakahfoods.com   | 21 Halal Hub, Shah Alam    |
+| SUP004     | TropicTaste    | Tropical Taste Sdn Bhd| 0173344556  | info@tropictaste.com     | 88 Fruit Rd, Penang        |
+| SUP005     | Bismi Halal     | Bismi Distributors    | 0169988776   | support@bismi.my         | 7 Market Lane, Johor Bahru |

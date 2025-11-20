@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/PurchaseOrderPanel.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/ReportData.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/model/PurchaseRequisition.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/company_logo.png</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/model/InventoryItem.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/model/PurchaseOrder.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/SamplePurchaseHistory.txt</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/FileHandler/InventoryFileService.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/ImMain.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/InventoryChartsPanel.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/LowStockManage.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/Report.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/PurchaseOrderVerifier.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/InventoryManage.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/inventory.txt</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/Low_Stock.txt</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/PurchaseOrders.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/Inventoymanager2.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/InventoryStockUpdater.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/LowStock.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/model/Supplier.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/Logout_btn.png</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/ManageReport.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/I_PurchaseOrder.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/DashboardPanel.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/user_profile.png</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/TopOrderedItems.png</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/inventoymanager2/src/inventoymanager2/ViewInventory.java</file>
+        </group>
+    </open-files>
+</project-private>

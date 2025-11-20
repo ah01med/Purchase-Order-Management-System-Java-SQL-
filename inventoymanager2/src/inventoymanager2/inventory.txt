@@ -1,0 +1,20 @@
+ITM001 | Fresh Milk 2L | 45 | SUP001 | FreshDairy Ltd | freshdairy@suppliers.com | 2025-04-25 | 20 | OK
+ITM002 | Rice 10kg | 70 | SUP002 | RiceWorld Pvt | riceworld@suppliers.com | 2025-04-25 | 30 | OK
+ITM003 | Bread Loaf | 15 | SUP003 | BakeHouse | bakehouse@suppliers.com | 2025-04-25 | 20 | Low Stock
+ITM004 | Butter 500g | 25 | SUP001 | FreshDairy Ltd | freshdairy@suppliers.com | 2025-04-25 | 15 | OK
+ITM005 | Sugar 1kg | 90 | SUP004 | SweetSuppliers | sweetsupply@suppliers.com | 2025-04-25 | 25 | OK
+ITM006 | Eggs Tray 30pcs | 10 | SUP001 | FreshDairy Ltd | freshdairy@suppliers.com | 2025-04-25 | 20 | Low Stock
+ITM007 | Cooking Oil 2L | 60 | SUP005 | OilDepot | oildepot@suppliers.com | 2025-04-25 | 20 | OK
+ITM80 | Canned Tuna 185g | 1010 | SUP78 | OceanFoods | oceanfoods@suppliers.com | 2025-05-12 | 15 | OK
+ITM009 | Soap Bar 125g | 12 | SUP007 | CleanLiving | cleanliving@suppliers.com | 2025-04-25 | 10 | OK
+ITM010 | Toothpaste 100g | 7 | SUP007 | CleanLiving | cleanliving@suppliers.com | 2025-04-25 | 15 | Low Stock
+ITM011 | Fresh Apples 1kg | 28 | SUP008 | FarmFresh Ltd | farmfresh@suppliers.com | 2025-04-25 | 15 | OK
+ITM012 | Frozen Chicken 1kg | 55 | SUP009 | MeatLovers | meatlovers@suppliers.com | 2025-04-25 | 25 | OK
+ITM013 | Mineral Water 1.5L | 100 | SUP010 | AquaPure | aquapure@suppliers.com | 2025-04-25 | 40 | OK
+ITM014 | Instant Noodles 5pk | 8 | SUP011 | QuickMeal Inc | quickmeal@suppliers.com | 2025-04-25 | 15 | Low Stock
+ITM015 | Baby Diapers M Size | 60 | SUP012 | BabyCare Ltd | babycare@suppliers.com | 2025-04-25 | 20 | OK
+ITM016 | Fresh Tomatoes 1kg | 18 | SUP008 | FarmFresh Ltd | farmfresh@suppliers.com | 2025-04-25 | 10 | OK
+ITM017 | Cheddar Cheese 500g | 22 | SUP001 | FreshDairy Ltd | freshdairy@suppliers.com | 2025-04-25 | 15 | OK
+ITM018 | Shampoo 250ml | 30 | SUP007 | CleanLiving | cleanliving@suppliers.com | 2025-04-25 | 20 | OK
+ITM019 | Floor Cleaner 1L | 14 | SUP013 | HomeEssentials | homeessentials@suppliers.com | 2025-04-25 | 10 | OK
+ITM020 | Detergent Powder 5kg | 38 | SUP013 | HomeEssentials | homeessentials@suppliers.com | 2025-04-25 | 15 | OK

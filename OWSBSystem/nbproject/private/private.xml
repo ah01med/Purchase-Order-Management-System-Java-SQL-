@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/model/SalesData.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/main/Admin_Items.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/main/LoginUI.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/model/Item.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/main/Admin_Supplier.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/main/image/profile.png</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/main/image/login5.png</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/main/Admin_Purchases.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/manager/InventoryManager.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/utils/TextFileManager.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/main/Registration.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/manager/ADMIN/PurchaseOrderManager.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/main/AdminDashboard.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/utils/Session.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/manager/ADMIN/suppliers.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/model/ASupplier.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/manager/ADMIN/Items.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/model/User.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/manager/ADMIN/PurchaseRequisitionManager.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/model/APurchaseRequisition.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/model/APurchaseOrder.java</file>
+            <file>file:/C:/Users/Khalef/Documents/NetBeansProjects/OWSBSystem/src/utils/Utils.java</file>
+        </group>
+    </open-files>
+</project-private>

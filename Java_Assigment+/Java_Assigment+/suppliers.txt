@@ -1,0 +1,10 @@
+SUP001|FreshFarms|freshfarms@gmail.com
+SUP002|TropicalGoods|tropicalgoods@gmail.com
+SUP003|GreenLeaf|greenleaf@gmail.com
+SUP004|FarmFresh|farmfresh@gmail.com
+SUP005|OrganicHarvest|organicharvest@gmail.com
+SUP006|NatureBest|naturebest@gmail.com
+SUP007|SunnyFields|sunnyfields@gmail.com
+SUP008|GoldenHarvest|goldenharvest@gmail.com
+SUP009|Fruitopia|fruitopia@gmail.com
+SUP010|VeggieWorld|veggieworld@gmail.com

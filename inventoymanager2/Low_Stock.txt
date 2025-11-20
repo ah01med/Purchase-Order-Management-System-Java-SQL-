@@ -1,0 +1,4 @@
+ITM003 | Bread Loaf | 15 | SUP003 | BakeHouse | bakehouse@suppliers.com | 2025-04-25 | 20 | Low Stock
+ITM006 | Eggs Tray 30pcs | 10 | SUP001 | FreshDairy Ltd | freshdairy@suppliers.com | 2025-04-25 | 20 | Low Stock
+ITM010 | Toothpaste 100g | 7 | SUP007 | CleanLiving | cleanliving@suppliers.com | 2025-04-25 | 15 | Low Stock
+ITM014 | Instant Noodles 5pk | 8 | SUP011 | QuickMeal Inc | quickmeal@suppliers.com | 2025-04-25 | 15 | Low Stock

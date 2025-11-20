@@ -1,0 +1,11 @@
+PR001|SM01|ITM001|Apples|30|2025-01-24|SUP001|FreshFarms|freshfarms@gmail.com|2025-01-20|Pending
+PR002|SM02|ITM002|Bananas|50|2025-02-15|SUP002|TropicalGoods|tropicalgoods@gmail.com|2025-02-10|Pending
+PR003|SM03|ITM003|Oranges|20|2025-02-25|SUP001|FreshFarms|freshfarms@gmail.com|2025-02-20|Pending
+PR004|SM01|ITM004|Tomatoes|45|2025-03-10|SUP003|GreenLeaf|greenleaf@gmail.com|2025-03-05|Pending
+PR005|SM02|ITM005|Potatoes|60|2025-03-18|SUP004|FarmFresh|farmfresh@gmail.com|2025-03-12|Pending
+PR006|SM01|ITM006|Lettuce|15|2025-03-22|SUP003|GreenLeaf|greenleaf@gmail.com|2025-03-18|Pending
+PR007|SM03|ITM007|Cucumbers|80|2025-03-29|SUP003|GreenLeaf|greenleaf@gmail.com|2025-03-24|Pending
+PR008|SM01|ITM008|Strawberries|25|2025-04-05|SUP002|TropicalGoods|tropicalgoods@gmail.com|2025-04-01|Pending
+PR009|SM02|ITM009|Mangoes|100|2025-04-10|SUP002|TropicalGoods|tropicalgoods@gmail.com|2025-04-05|Pending
+PR010|SM03|ITM010|Blueberries|55|2025-04-15|SUP001|FreshFarms|freshfarms@gmail.com|2025-04-10|Pending
+PR1745763970714|SM01|ITM011|Watermelons|40|2025-04-18|SUP004|FarmFresh|farmfresh@gmail.com|2025-04-15|Pending
